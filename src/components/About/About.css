@@ -1,0 +1,27 @@
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10%;
+  flex-wrap: wrap;
+}
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+.info-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* max-width: 120px; */
+}
+.info-card h1 {
+  font-size: 55px;
+  margin-right: 20px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.info-card p {
+  color: white;
+  font-size: 20px;
+}

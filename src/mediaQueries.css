@@ -1,0 +1,66 @@
+@media (max-width: 10280px) {
+  .app video.back-vid {
+    height: 120%;
+  }
+  .app .cover {
+    height: 120%;
+  }
+}
+@media (max-width: 1024px) {
+  .blackhole-box video {
+    margin-top: -21%;
+  }
+  .hero-info h1 {
+    font-size: 40px;
+    margin-top: 10px;
+    margin-bottom: 8px;
+    max-width: 450px;
+  }
+  .hero-info > p {
+    font-size: 18px;
+  }
+  .astro-img {
+    width: 350px;
+  }
+  .about .info-card p {
+    font-size: 18px;
+  }
+  .app video.back-vid {
+    height: 170%;
+  }
+}
+@media (max-width: 768px) {
+  .app video.back-vid {
+    height: 170%;
+  }
+  .app .cover {
+    width: 100%;
+    height: 170%;
+  }
+  .astro-img {
+    display: none;
+  }
+  .hero-info {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 150px;
+  }
+  .hero-info h1 {
+    font-size: 30px;
+    line-height: 1.6;
+    margin-top: 30px;
+  }
+  .hero-info p {
+    font-size: 16px;
+    margin-top: 10px;
+  }
+  .hero-info .title {
+    font-size: 14px;
+    width: 260px;
+  }
+  .about {
+    margin-top: 90px;
+  }
+}
